@@ -74,6 +74,13 @@ External database
 * ID: gid, geom_field: geom
 * instruction: create PostGIS connection, create PostGIS layer using this connection, create MapServer style, add style layer to the map
 
+Upload project
+-----------------
+
+* description: QGIS project
+* filename: qgis_upload_project.zip
+* instruction: unpack, open project with QGIS, use NextGIS Connect to upload the whole project
+
 Bugs
 ----
 
