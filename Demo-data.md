@@ -1,4 +1,4 @@
-Datasets and services for testing NGW capabilities
+Datasets and services for testing nextgis.com/NGW capabilities
 
 * Geographic area: Krymsk
 * [Download](https://github.com/nextgis/nextgisweb_demodata)
