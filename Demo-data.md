@@ -80,3 +80,7 @@ Bugs
 geometries\multi-incorrect
 
 Error message: Geometry type (Multipolygon) does not match column type (Polygon).
+
+geometries\mixed-geometries
+
+Error message:  Unsupported geometry type: 'Unknown (any)'.
