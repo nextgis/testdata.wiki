@@ -73,3 +73,10 @@ External database
 * layer: topo500m-rus
 * ID: gid, geom_field: geom
 * instruction: create PostGIS connection, create PostGIS layer using this connection, create MapServer style, add style layer to the map
+
+Bugs
+----
+
+geometries\multi-incorrect
+
+Error message: Geometry type (Multipolygon) does not match column type (Polygon).
