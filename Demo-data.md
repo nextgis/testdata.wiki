@@ -84,10 +84,11 @@ Upload project
 Bugs
 ----
 
-geometries\multi-incorrect
-
+File: geometries\multi-incorrect
 Error message: Geometry type (Multipolygon) does not match column type (Polygon).
 
-geometries\mixed-geometries
+File: geometries\mixed-geometries.geojson (Polygons and MultiPolygons)
+Error message:  Unsupported geometry type: 'Unknown (any)'. Probable reason: data contain mixed geometries.
 
-Error message:  Unsupported geometry type: 'Unknown (any)'.
+File: geometries\mixed-poly-point.geojson (Points and Polygon)
+Error message:  Unsupported geometry type: 'Unknown (any)'. Probable reason: data contain mixed geometries.
