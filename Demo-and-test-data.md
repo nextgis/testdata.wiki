@@ -1,4 +1,4 @@
-Datasets and services for testing nextgis.com/NGW capabilities
+Datasets and services for demoing and testing nextgis.com/NGW/NGM/NGQ capabilities.
 
 * Geographic area: Krymsk
 * [Download](https://github.com/nextgis/nextgisweb_demodata)
@@ -7,8 +7,8 @@ Vector layer 1
 --------------
 
 * description: Buildings 
-* filename: buildings.geojson
-* format: GeoJSON 
+* filename: buildings.geojson или buildings.zip
+* format: GeoJSON или GeoJSON zipped (Note: nextgis.com currently can't upload zipped GeoJSON)
 * source: OpenStreetMap
 * instruction: Add vector layer, Add vector style
 
