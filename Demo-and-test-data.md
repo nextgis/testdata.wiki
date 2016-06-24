@@ -1,7 +1,8 @@
 Datasets and services for demoing and testing nextgis.com/NGW/NGM/NGQ capabilities.
 
-* Geographic area: Krymsk
-* [Download](https://github.com/nextgis/nextgisweb_demodata)
+* Geographic area 1: Krymsk
+* Geographic area 2: Center of Moscow (citymap)
+* [Download whole](https://github.com/nextgis/nextgisweb_demodata/archive/master.zip)
 
 Vector layer 1
 --------------
@@ -74,12 +75,19 @@ External database
 * ID: gid, geom_field: geom
 * instruction: create PostGIS connection, create PostGIS layer using this connection, create MapServer style, add style layer to the map
 
-Upload project
------------------
+Upload project - web
+--------------------
 
-* description: QGIS project
+* description: QGIS project for Moscow (Citymap) ([result of upload](http://maxim.nextgis.com/resource/68/display))
 * filename: qgis_upload_project.zip
 * instruction: unpack, open project with QGIS, use NextGIS Connect to upload the whole project
+
+NGRC package
+------------
+
+* description: QGIS Citymap project rendered by QTiles 
+* filename: project.ngrc
+* instruction: upload to NGM, Add local, Zoom to layer
 
 Bugs
 ----
