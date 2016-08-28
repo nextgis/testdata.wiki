@@ -92,11 +92,14 @@ NGRC package
 Bugs
 ----
 
-* File: geometries\multi-incorrect
+File: geometries\multi-incorrect
 * Error message: Geometry type (Multipolygon) does not match column type (Polygon).
+* Imports fine with NextGIS Connect (fix incorrect geometries option in ON)
 
-* File: geometries\mixed-geometries.geojson (Polygons and MultiPolygons)
+File: geometries\mixed-geometries.geojson (Polygons and MultiPolygons)
 * Error message:  Unsupported geometry type: 'Unknown (any)'. Probable reason: data contain mixed geometries.
+* Imports fine with NextGIS Connect (fix incorrect geometries option in ON)
 
-* File: geometries\mixed-poly-point.geojson (Points and Polygon)
+
+File: geometries\mixed-poly-point.geojson (Points and Polygon)
 * Error message:  Unsupported geometry type: 'Unknown (any)'. Probable reason: data contain mixed geometries.
