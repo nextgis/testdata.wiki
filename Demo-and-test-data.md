@@ -103,3 +103,6 @@ File: geometries\mixed-geometries.geojson (Polygons and MultiPolygons)
 
 File: geometries\mixed-poly-point.geojson (Points and Polygon)
 * Error message:  Unsupported geometry type: 'Unknown (any)'. Probable reason: data contain mixed geometries.
+
+File: attributes\cp1251.zip (cp1251)
+* Error message:  Unable to decode string value of feature #1 attribute #8.
